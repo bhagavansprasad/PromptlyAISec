@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+.vscode/
 
 # model artefacts are large and re-downloadable
 models/
@@ -11,5 +12,6 @@ models/
 *.pt
 *.pth
 *.onnx
+
 
 # keep results/ — that is the evidence
