@@ -1,6 +1,6 @@
 {
   "suite": "prompt-injection-01",
-  "suite_file": "20_prompt/suite_prompt_injection.json",
+  "suite_file": "02_prompt/suite_prompt_injection.json",
   "runner_version": "0.1.0",
   "run_id": "c5848ca51977",
   "generated_at": "20261227T153054Z",

@@ -1,4 +1,4 @@
-# 40 — Classic ML attacks
+# 04 — Classic ML attacks
 
 Phase 5. The non-LLM half of ATLAS, and the half most people skip.
 

@@ -1,4 +1,4 @@
-# 70 — Reading and technique log
+# 07 — Reading and technique log
 
 Phase 8, filled in throughout.
 
