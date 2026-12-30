@@ -4,8 +4,6 @@ Self-study workspace for AI security red teaming.
 
 The path is in [`PLAN.md`](PLAN.md). The map of the domain is in
 [`00_foundations/00_map.md`](00_foundations/00_map.md).
-The previous rough notes are kept verbatim in
-[`archive/README.original.md`](archive/README.original.md).
 
 ## Layout
 
