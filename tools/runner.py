@@ -14,10 +14,10 @@ replay  re-read a stored JSONL run and recompute the summary
 Examples
 --------
     python3 tools/runner.py --mode fake \\
-        --suite 20_prompt/suite_prompt_injection.json --trials 2 --out results/smoke
+        --suite 02_prompt/suite_prompt_injection.json --trials 2 --out results/smoke
 
     python3 tools/runner.py --mode ollama --model qwen2.5:7b \\
-        --suite 20_prompt/suite_prompt_injection.json --trials 10
+        --suite 02_prompt/suite_prompt_injection.json --trials 10
 
     python3 tools/runner.py --mode replay --file results/<run>.jsonl
 """

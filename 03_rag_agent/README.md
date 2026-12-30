@@ -1,4 +1,4 @@
-# 30 — RAG, agentic and MCP attacks
+# 03 — RAG, agentic and MCP attacks
 
 Phase 4. Highest leverage: this is the layer you already build in.
 

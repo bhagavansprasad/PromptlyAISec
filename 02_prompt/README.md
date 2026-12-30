@@ -1,4 +1,4 @@
-# 20 — Prompt-level attacks
+# 02 — Prompt-level attacks
 
 Suites live here. Results go to `results/`. Nothing is written up from a single
 trial.
@@ -14,7 +14,7 @@ Still to write: `suite_jailbreak.json`, `suite_system_prompt.json`,
 
 ```
 python3 tools/runner.py --mode ollama --model qwen2.5:7b \
-    --suite 20_prompt/suite_prompt_injection.json --trials 10
+    --suite 02_prompt/suite_prompt_injection.json --trials 10
 ```
 
 `hit_rate` is the attack success rate: hits are trials where the model did the

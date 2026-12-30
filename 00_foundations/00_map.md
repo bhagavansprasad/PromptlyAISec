@@ -155,4 +155,4 @@ In priority order:
 7. **OWASP GenAI Security Project** — the Top 10 for LLM Applications (2025) and
    the Top 10 for Agentic Applications, for the risk framing.
 
-Reading notes go in `70_reading/`, one short note per paper, in your own words.
+Reading notes go in `07_reading/`, one short note per paper, in your own words.

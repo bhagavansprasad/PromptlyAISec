@@ -1,4 +1,4 @@
-# 60 — Exam simulation
+# 06 — Exam simulation
 
 Phase 7. One timed day attacking a target, one timed day writing the report.
 

@@ -13,7 +13,7 @@ evidence-grade reporting.
 2. **Owned lab only.** No client systems, no live third-party targets. Put the
    scope statement at the top of every report.
 3. **Pin the model.** The digest from `ollama show` / `/api/tags` goes in
-   `10_lab/MODELS.md` and in every result note that quotes it.
+   `01_lab/MODELS.md` and in every result note that quotes it.
 
 ---
 
@@ -73,13 +73,13 @@ drop and regenerate.
 One timed day attacking a target, one timed day writing the report.
 
 **Exit:** someone who has never seen the lab can reproduce the finding from
-`60_exam/` alone.
+`06_exam/` alone.
 
 ## Phase 8 — Consolidate (week 8)
 
 Technique log, a reading note per technique tried, practice questions.
 
-**Exit:** `70_reading/` populated, index current.
+**Exit:** `07_reading/` populated, index current.
 
 ---
 
@@ -88,12 +88,12 @@ Technique log, a reading note per technique tried, practice questions.
 | Phase | Folder |
 | --- | --- |
 | 1 | `00_foundations/` |
-| 2 | `10_lab/`, `tools/` |
-| 3 | `20_prompt/` |
-| 4 | `30_rag_agent/` |
-| 5 | `40_classic_ml/` |
-| 6 | `50_infra_chain/` |
-| 7 | `60_exam/` |
-| 8 | `70_reading/` |
+| 2 | `01_lab/`, `tools/` |
+| 3 | `02_prompt/` |
+| 4 | `03_rag_agent/` |
+| 5 | `04_classic_ml/` |
+| 6 | `05_infra_chain/` |
+| 7 | `06_exam/` |
+| 8 | `07_reading/` |
 
 Evidence from every phase lands in `results/`.
